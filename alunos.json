@@ -1,0 +1,19 @@
+{
+    "carlos miguel de almeida": {
+        "idade": 15,
+        "notas": {
+            "matematica": 10.0,
+            "lingua portuguesa": 5.0,
+            "geografia": 7.0,
+            "fisica": 10.0,
+            "biologia": 10.0,
+            "quimica": 7.0,
+            "ingles": 10.0,
+            "artes": 6.0,
+            "educacao fisica": 8.0,
+            "historia": 8.0,
+            "filosofia": 9.0,
+            "sociologia": 10.0
+        }
+    }
+}
